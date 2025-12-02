@@ -4,6 +4,8 @@ import java.util.*;
 
 //Función de Convertir Temperatura por Antonio Duarte
 
+//Contribución de Juan Pérez: Módulo de Temperatura
+
 public class ConversorUnidades {
 
 	public static void main(String[] args) {
