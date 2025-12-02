@@ -2,6 +2,8 @@ package conversorunidades;
 
 import java.util.*;
 
+//Función de Convertir Temperatura por Antonio Duarte
+
 public class ConversorUnidades {
 
 	public static void main(String[] args) {
